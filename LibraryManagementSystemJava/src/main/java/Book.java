@@ -21,11 +21,25 @@ public class Book {
     }
 
     // Getters and Setters
-    public int getId() { return id; }
-    public String getTitle() { return title; }
-    public String getAuthor() { return author; }
-    public boolean isAvailable() { return isAvailable; }
-    public void setAvailable(boolean available) { isAvailable = available; }
+    public int getId() { 
+        return id; 
+    }
+    
+    public String getTitle() { 
+        return title; 
+    }
+    
+    public String getAuthor() { 
+        return author; 
+    }
+    
+    public boolean isAvailable() { 
+        return isAvailable; 
+    }
+    
+    public void setAvailable(boolean available) { 
+        isAvailable = available; 
+    }
 
     @Override
     public String toString() {
